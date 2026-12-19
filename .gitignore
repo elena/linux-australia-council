@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Obsidian local workspace state (shared config like app.json is committed)
+.obsidian/workspace*
+
+# Build output — CI produces this as a downloadable artifact
+/year-*-Annual-Report.pdf
+/report.typ
+/.build/
+
+# Editors
+*.swp
+*~
+.idea/
+.vscode/
