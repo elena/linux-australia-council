@@ -8,10 +8,16 @@ Desktop.ini
 # Obsidian local workspace state (shared config like app.json is committed)
 .obsidian/workspace*
 
+# Python
+.venv/
+__pycache__/
+*.pyc
+
 # Build output — CI produces this as a downloadable artifact
 /year-*-Annual-Report.pdf
 /report.typ
 /.build/
+/annual-report-generation/.build/
 
 # Editors
 *.swp

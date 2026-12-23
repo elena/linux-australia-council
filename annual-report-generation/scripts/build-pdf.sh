@@ -11,15 +11,20 @@
 
 set -eu
 
+PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$PROJECT_DIR"
+
 SRC_DIR="2026"
-OUTPUT="year-$(basename "$SRC_DIR")-Annual-Report.pdf"
-STYLE="2026/report-style.typ"
+OUTPUT="reports/year-$(basename "$SRC_DIR")-Annual-Report.pdf"
+
+STYLE="${SRC_DIR}/report-style.typ"
+
 TEMP_DIR=".build"
 rm -rf "$TEMP_DIR"
 mkdir -p "$TEMP_DIR"
 trap "rm -rf '$TEMP_DIR'" EXIT
 
-# Build the cover page from its Typst source, if present
+# Build the cover page
 if [ -f "${SRC_DIR}/00-cover.typ" ]; then
   typst compile --root . --font-path assets/fonts "${SRC_DIR}/00-cover.typ" "${SRC_DIR}/00-cover.pdf"
 fi

@@ -3,12 +3,14 @@ name: Build Annual Report PDF
 on:
   push:
     paths:
-      - '2026/**'
-      - 'scripts/**'
+      - 'annual-report-generation/2026/**'
+      - 'annual-report-generation/scripts/**'
+      - 'annual-report-generation/assets/**'
   pull_request:
     paths:
-      - '2026/**'
-      - 'scripts/**'
+      - 'annual-report-generation/2026/**'
+      - 'annual-report-generation/scripts/**'
+      - 'annual-report-generation/assets/**'
   workflow_dispatch:
 
 jobs:
@@ -30,11 +32,11 @@ jobs:
           sudo mv /tmp/typst-x86_64-unknown-linux-musl/typst /usr/local/bin/
 
       - name: Build PDF
-        run: ./scripts/build-pdf.sh
+        run: ./annual-report-generation/scripts/build-pdf.sh
 
       - name: Upload PDF artifact
         uses: actions/upload-artifact@v4
         with:
           name: year-2026-annual-report-pdf
-          path: year-2026-Annual-Report.pdf
+          path: annual-report-generation/reports/year-2026-Annual-Report.pdf
           retention-days: 30

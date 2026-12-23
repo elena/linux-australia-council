@@ -3,8 +3,8 @@
 // Font: Cairo (SIL Open Font License) — see assets/fonts/Cairo-LICENSE.txt
 // Palette based on the 2024 annual report design.
 
-#set text(font: "Cairo", size: 10.5pt, fill: rgb("3f3f3f"))
-#set page(margin: (x: 2cm, y: 2cm), fill: white)
+#set text(font: "Cairo", size: 10pt, fill: rgb("3f3f3f"))
+#set page(margin: (x: 2cm, y: 2cm), fill: white, columns: 2)
 
 // Report palette (2024 design)
 #let la-dark = rgb("3f3f3f")

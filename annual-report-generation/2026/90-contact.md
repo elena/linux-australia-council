@@ -3,6 +3,10 @@ title: Contact & Acknowledgments
 order: 90
 ---
 
+```{=typst}
+#set page(columns: 1)
+```
+
 # Contact
 
 ## Get in Touch
