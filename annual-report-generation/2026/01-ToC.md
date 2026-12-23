@@ -23,11 +23,15 @@ order: 01
   [Treasurer's Report], [7],
   [Admin Team], [8],
   [Media & Communications Report], [9],
-  [Grants Program Report], [10],
-  [PyCon AU 2026], [11],
-  [Contact], [14],
-  [Appendix 1: Profit & Loss by Conference], [15],
-  [Appendix 2: Auditor's Report], [16],
+  [Everything Open 2026 Report], [10],
+  [Grants Program Report], [11],
+  [Sponsorships and Subcommittees Reports], [12],
+  [PyCon AU 2026], [13],
+  [Drupal South 2026], [14],
+  [Public Sector Network NSW 2026], [15],
+  [Contact], [16],
+  [Appendix 1: Profit & Loss by Conference], [17],
+  [Appendix 2: Auditor's Report], [18],
 )
 ]
 ```
