@@ -1,6 +1,6 @@
 ---
-title: Council
-order: 03
+title: About the Council
+order: 3
 ---
 
 ```{=typst}

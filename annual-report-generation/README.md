@@ -41,6 +41,11 @@ STYLE="${SRC_DIR}/report-style.typ"
 
 #### Install Requirements
 
+Python:
+```bash
+python3 -m pip install pypdf
+```
+
 OS:
 ```bash
 sudo apt install pandoc poppler-utils

@@ -26,6 +26,40 @@ This directory contains the source files for the Linux Australia 2026 Annual Rep
 
 To include a PDF in the report, add it here with a numeric prefix, for example `61-sponsor-logos.pdf`. It will be inserted in sort order alongside the Markdown sections. PDFs are included as-is without re-formatting.
 
+## Including images
+
+Save images in `assets/` and reference them as `assets/<filename>` in Markdown. The build copies local assets into `.build` so Typst can resolve them. Remote image URLs are not supported during PDF compilation.
+
+## Markdown page watermark
+
+Markdown sections include a faint Linux Australia logo at the bottom left by default. To disable it for one section, add this raw Typst block near the top of that Markdown file:
+
+```{=typst}
+#set page(background: none)
+```
+
+## Section separator pages
+
+To create a full-page section divider, add a numbered Markdown file with this front matter and a single heading:
+
+```markdown
+---
+layout: separator
+---
+
+# Section title
+```
+
+The heading is enlarged and centered on an otherwise empty page.
+
+## Dynamic ToC
+
+`*ToC.md` is a template. During the build, `scripts/generate-toc.py` replaces `// TOC_ENTRIES` with one entry per numbered section using actual page counts. Markdown titles come from front matter or headings, and PDF titles come from filenames. Use `toc-title` in front matter to override a title, or `toc: false` to omit a section. The build repeats until the ToC and page numbers stabilize.
+
+## Page numbers
+
+Markdown-generated pages after the ToC have continuous bottom-right page numbers starting at 1. The cover and ToC are unnumbered. Included PDFs are merged unchanged, but their pages still count toward subsequent numbering.
+
 ## Styling and assets
 
 Markdown sections are styled by `report-style.typ`. The report uses Cairo fonts from `../assets/fonts/`, a white background, dark grey text, and orange/yellow accents.
